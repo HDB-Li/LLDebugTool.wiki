@@ -1,2 +1,1 @@
 ### Finally, if you find this page can't solve your problem, please open a issue.
-[Home](https://github.com/HDB-Li/LLDebugTool/wiki) - [Use Help](https://github.com/HDB-Li/LLDebugTool/wiki) - [FAQ](https://github.com/HDB-Li/LLDebugTool/wiki) - [API Reference](https://github.com/HDB-Li/LLDebugTool/wiki)
