@@ -41,5 +41,3 @@ This solves all the reporting errors, and the `LLog macro` calls the `LLDebugToo
 #### Source files
 
 Coming soon.
-
-## Finally, if you find this page can't solve your problem, please open a issue.
