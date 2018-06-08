@@ -1,6 +1,4 @@
-## Home
-
-* [Home](https://github.com/HDB-Li/LLDebugTool/wiki)
+# [Home](https://github.com/HDB-Li/LLDebugTool/wiki)
 
 ## Getting Started
 
