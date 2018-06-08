@@ -20,7 +20,7 @@ When you integrate in this way, you will find that your code will have a lot of 
 }
 ```
 
-If it's an `LLog macro` or any other `LLog macro`, it's especially silly to do this because you need to add a `#ifdef DEBUG` and `#endif` before and after every `Log macro` everywhere. To solve this problem, look at the [`LLDebugToolMacros.h`](https://github.com/HDB-Li/LLDebugTool/blob/master/LLDebugTool/DebugTool/LLDebugToolMacros.h) and copy the following code into your PCH file.
+If it's an `LLog macro` or any other `LLog macro`, it's especially silly to do this because you need to add a `#ifdef DEBUG` and `#endif` before and after every `LLog macro` everywhere. To solve this problem, look at the [`LLDebugToolMacros.h`](https://github.com/HDB-Li/LLDebugTool/blob/master/LLDebugTool/DebugTool/LLDebugToolMacros.h) and copy the following code into your PCH file.
 
 ```
 // Your PCH file.
@@ -36,10 +36,10 @@ If it's an `LLog macro` or any other `LLog macro`, it's especially silly to do t
 #endif
 ```
 
-This solves all the reporting errors, and the `Log macro` calls the `LLDebugTool` method when the `DEBUG environment` is run, and `NSLog` methods when the `Release environment` is run.
+This solves all the reporting errors, and the `LLog macro` calls the `LLDebugTool` method when the `DEBUG environment` is run, and `NSLog` methods when the `Release environment` is run.
 
 #### Source files
 
 Coming soon.
 
-Finally, if you find any other `Debug environment` and `Release environment` problems, please open a issue.
+## Finally, if you find this page can't solve your problem, please open a issue.
