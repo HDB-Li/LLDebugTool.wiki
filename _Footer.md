@@ -1,1 +1,1 @@
-### Finally, if you find this page can't solve your problem, please open a issue.
+### If you find this page can't solve your problem, please open a issue.
