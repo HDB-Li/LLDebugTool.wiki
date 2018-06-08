@@ -1,6 +1,6 @@
 ## This page is show how to use LLDebugTool only in Debug environment.
 
-[点击查看中文简介](https://github.com/HDB-Li/LLDebugTool/wiki/如果在Debug环境中使用)
+[点击查看中文简介](https://github.com/HDB-Li/LLDebugTool/wiki/如何仅在Debug环境中使用)
 
 #### CocoaPods
 Typically, when you only want to use a library in a `Debug environment`, you'll write a line in Podfile like this `pod 'LLDebugTool':configurations => ['Debug']`.
