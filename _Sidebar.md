@@ -8,6 +8,7 @@
 ## Use Help
 
 * [Use In Debug](https://github.com/HDB-Li/LLDebugTool/wiki/Use-in-Debug-environment)
+* [Use Components](https://github.com/HDB-Li/LLDebugTool/wiki/Use-Components)
 
 ## Communication
 
